@@ -1,0 +1,21 @@
+a {
+    color: blue;
+    text-decoration: none;
+}
+nav a {
+    font-weight: bold;
+}
+.important {
+    background-color: yellow;
+    color: red;
+}
+#conclusion {
+    color: green;
+    font-style: italic;
+}
+h1,h2 {
+    font-family: sans-serif;
+}
+.pa {
+    font-size: 18px;
+}

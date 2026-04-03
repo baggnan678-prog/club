@@ -1,0 +1,197 @@
+body {
+  background-image: url("./TOO_restaurant_Panoramique_vue_Paris_nuit_v2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #af00f5;
+}
+#hello {
+  text-align: center;
+  color: bisque;
+}
+#ent {
+  background-color: rgba(0, 51, 80, 0.7);
+  color: white;
+  padding: 1%;
+  border-radius: 700px;
+  width: 93%;
+  margin: auto;
+  text-align: center;
+}
+#nav {
+  background-color: rgba(80, 51, 0, 0.7);
+  padding: 7px;
+  justify-content: center;
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  cursor: pointer;
+}
+#nav li {
+  margin: 0 10%;
+}
+#nav a {
+  text-decoration: none;
+  color: beige;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+#nav :hover {
+  transform: scale(1.75);
+  border-radius: 10%;
+  background-color: coral;
+}
+#hel {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+#hello {
+  white-space: nowrap;
+
+  display: inline-block;
+  padding-left: 100%;
+  animation: defilement-tgv 25s linear infinite;
+}
+@keyframes defilement-tgv {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(-110%, 0);
+  }
+}
+#hello :hover {
+  animation-play-state: paused;
+}
+/* Style général du conteneur */
+#menu {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  text-align: center;
+  color: #ff8c00;
+  font-size: 250%;
+}
+
+/* Titres */
+h2 {
+  color: #d35400; /* Une couleur orangée rappelant la cuisine */
+  margin-bottom: 30px;
+}
+
+/* Style de la liste des menus (ID: lime) */
+#lime {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* S'adapte sur mobile */
+  list-style-type: none; /* Enlève les points de la liste */
+  padding: 0;
+  gap: 20px;
+}
+
+#lime li {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  width: 20%; /* Largeur fixe pour l'alignement */
+}
+
+/* Galerie d'images des plats (ID: img) */
+
+/* Style commun pour toutes les images */
+#menu img {
+  border-radius: 8px;
+  object-fit: contain; 
+  width: 100%; 
+  height: 65%; 
+  object-fit: cover;
+  display: block;
+  margin: 3px auto;
+}
+
+/* Effet interactif au survol */
+#lime li:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+/* Style du conteneur de la galerie */
+#img {
+  padding: 40px 20px;
+  background-color: #f9f9f9; 
+  text-align: center;
+}
+
+/* Style du titre de la section */
+#img h3 {
+  font-size: 1.8em;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-family: "Arial", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Configuration de la Grille */
+#img {
+  display: grid;
+  /* Crée autant de colonnes de 250px que possible */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px; /* Espace entre les photos */
+  max-width: 1200px;
+  margin: 0 auto; /* Centre la galerie sur la page */
+}
+
+/* Style des images */
+#img img {
+  width: 100%; /* L'image prend toute la largeur de sa cellule */
+  height: 250px; /* Hauteur fixe pour uniformiser la galerie */
+  object-fit: cover; /* Recadre l'image sans la déformer */
+  border-radius: 15px; /* Coins arrondis */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Effet au survol (Hover) */
+#img img:hover {
+  transform: translateY(-10px); /* Soulève l'image */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  filter: brightness(1.1); /* Rend l'image légèrement plus lumineuse */
+  cursor: pointer;
+}
+#loca {
+  color: #d35400;
+  margin: auto;
+  display: flex;
+  text-align: center;
+  background-color: rgba(248, 248, 248, 0.7);
+  border-radius: 80%;
+  width: 40%;
+}
+.atout {
+  margin: auto;
+  padding: 1%;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 0%;
+  width: 71%;
+  height: 25%;
+  color: rgb(255, 106, 0);
+}
+.atout li {
+  text-align: center;
+}
+
+.atout ul {
+  margin: 0 10%;
+}
+form {
+  background-color: rgba(0, 51, 80, 0.7);
+  color: white;
+  padding: 1%;
+  border-radius: 700px;
+  width: 93%;
+  margin: auto;
+  text-align: center;
+}

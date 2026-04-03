@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>UTM Lunch - Haute Gastronomie</title>
+    <style>
+      /* Design inspiré du luxe : Couleurs Or, Noir et Blanc */
+      body {
+        background-color: #0a0a0a; /* Fond noir profond */
+        color: #d4af37; /* Couleur Or */
+        font-family: "Georgia", serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+      }
+
+      .luxury-card {
+        background: #1a1a1a;
+        padding: 40px;
+        border: 1px solid #d4af37;
+        border-radius: 0px; /* Le luxe préfère souvent les angles droits */
+        max-width: 500px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      }
+
+      h1 {
+        font-size: 2.5em;
+        letter-spacing: 5px;
+        text-transform: uppercase;
+        margin-bottom: 5px;
+      }
+
+      .subtitle {
+        font-size: 0.9em;
+        letter-spacing: 2px;
+        color: #ffffff;
+        margin-bottom: 30px;
+      }
+
+      .details {
+        text-align: left;
+        color: #f1f1f1;
+        line-height: 1.8;
+        border-top: 1px solid #333;
+        padding-top: 20px;
+      }
+
+      .highlight {
+        color: #d4af37;
+        font-weight: bold;
+      }
+
+      .btn-reservation {
+        display: inline-block;
+        margin-top: 30px;
+        padding: 12px 30px;
+        border: 1px solid #d4af37;
+        background: transparent;
+        color: #d4af37;
+        text-decoration: none;
+        transition: 0.3s;
+        text-transform: uppercase;
+        font-size: 0.8em;
+        letter-spacing: 2px;
+      }
+
+      .btn-reservation:hover {
+        background: #d4af37;
+        color: #000;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="luxury-card">
+      <h1>UTM LUNCH</h1>
+      <div class="subtitle">RÉSERVE GASTRONOMIQUE • OUAGA 2000</div>
+
+      <div class="details">
+        <p>
+          <span class="highlight">Le Concept :</span> Une expérience sensorielle
+          unique où le <span class="highlight">Petit Mil</span> rencontre la
+          truffe noire dans un cadre feutré.
+        </p>
+        <p>
+          <span class="highlight">Localisation :</span> Avenue de la Résidence
+          Royale, Zone A, Ouaga 2000.
+        </p>
+        <p>
+          <span class="highlight">Cave :</span> Sélection exclusive de crus
+          classés et mixologie sur mesure.
+        </p>
+        <p>
+          <span class="highlight">Horaires :</span> Uniquement sur réservation.
+          Dîner de 19h30 à 00h00.
+        </p>
+      </div>
+
+      <button
+        class="btn-reservation"
+        onclick="
+          prompt(
+            'Pour quel heure et quels sont les caractéristique de la table que vous voulez',
+          );
+          alert('Votre réservation à été prise en compte');
+        "
+      >
+        Solliciter une table
+      </button>
+    </div>
+  </body>
+</html>

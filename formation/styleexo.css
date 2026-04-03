@@ -1,0 +1,40 @@
+body {
+  font-family: cursive;
+}
+#te {
+  background-color: rgba(0, 223, 74, 0.681);
+}
+#Bf1 {
+  text-align: center;
+  font-size: xx-large;
+  color: blue;
+  animation: defilement-tgv 25s linear infinite;
+}
+#pl {
+  background-color: rgba(211, 7, 7, 0.696);
+}
+@keyframes defilement-tgv {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(-100%, 0);
+  }
+}
+#Bf2 {
+  text-align: center;
+  font-size: xx-large;
+  color: blue;
+}
+#Lp {
+  background-color: yellow;
+  text-align: center;
+}
+
+#ma {
+  text-decoration: underline;
+}
+#ni,
+#ni2 {
+  text-decoration: underline;
+}
