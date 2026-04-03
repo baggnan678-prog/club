@@ -1,0 +1,16 @@
+span {
+  background-color: yellow;
+}
+
+p {
+  background-color: lightgreen;
+  display: inline;
+}
+#pa {
+  width: 200px;
+  height: 80px;
+  display: inline-block;
+}
+#po {
+  display: block;
+}
